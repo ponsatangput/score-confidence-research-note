@@ -1,0 +1,8 @@
+# Score Confidence from Model Curvature
+
+**Ponpiboon (Pon) Satangput** — Concept and research direction  
+AI research assistance: อู้ฟู่ (ChatGPT)
+
+[Short research note (HTML)](Short-Research-Note.html) — download the file and open it in a browser.
+
+Private exploratory draft, 30 December 2026. A single public binary-classification example and a mathematical framework for score stability. No clinical or production claim, no claim of novelty, and no public release until review.
